@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://africa-earners.vercel.app
+
+# Sitemaps
+Sitemap: https://africa-earners.vercel.app/sitemap.xml

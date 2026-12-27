@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+.vercel/
+.env*
+!.env.example
+.DS_Store
+*.log
+
+# Generated during production builds
+public/sitemap*.xml
